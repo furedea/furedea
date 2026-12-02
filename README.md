@@ -35,15 +35,15 @@
 
 ## Projects
 
-| Project                                                     | What                                                                                      | Stack             | Links                                                                       |
-| ----------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------- | --------------------------------------------------------------------------- |
-| [agent-harness](https://github.com/furedea/agent-harness)   | One Nix config for the hooks, skills, and permissions of coding agents                    | Rust, Nix         | [Design](https://github.com/furedea/agent-harness/blob/main/docs/DESIGN.md) |
-| [agent-config](https://github.com/furedea/agent-config)     | My agent-harness source: the instructions, skills, hooks, and permissions I run every day | Python            | [Design](https://github.com/furedea/agent-config/blob/main/docs/DESIGN.md)  |
-| [dotfiles](https://github.com/furedea/dotfiles)             | My macOS setup on nix-darwin, running agent-harness daily                                 | Nix               | —                                                                           |
-| [furedea.com](https://github.com/furedea/furedea.com)       | My personal website and blog                                                              | TypeScript, Astro | [Visit](https://furedea.com)                                                |
-| [effort-or-luck](https://github.com/furedea/effort-or-luck) | A browser game: is job hunting effort or luck?                                            | TypeScript, Astro | [Play](https://furedea.com/effort-or-luck/)                                 |
-| [rater](https://github.com/furedea/rater)                   | Terminal annotation tool: label, measure agreement, adjudicate, and serve over SSH        | Go                | [Release](https://github.com/furedea/rater/releases/latest)                 |
-| [LLM-chatbot](https://github.com/Okapi-dog/LLM-chatbot)     | LINE chatbot recommending products with an LLM (team)                                     | Python            | [Commits](https://github.com/Okapi-dog/LLM-chatbot/commits?author=furedea)  |
+| Project                                                     | What                                                                                                            | Stack             | Links                                                                        |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------- | ---------------------------------------------------------------------------- |
+| [agent-harness](https://github.com/furedea/agent-harness)   | One Nix config for the hooks, skills, and permissions of coding agents                                          | Rust, Nix         | [Design](https://github.com/furedea/agent-harness/blob/main/docs/DESIGN.md)  |
+| [agent-config](https://github.com/furedea/agent-config)     | My agent-harness source: the instructions, skills, hooks, and permissions I run every day                       | Python            | [Design](https://github.com/furedea/agent-config/blob/main/docs/DESIGN.md)   |
+| [agent-platform](https://github.com/furedea/agent-platform) | Infrastructure for running coding agents, starting with a typed GitHub Gateway that keeps tokens away from them | Rust              | [Design](https://github.com/furedea/agent-platform/blob/main/docs/DESIGN.md) |
+| [dotfiles](https://github.com/furedea/dotfiles)             | My macOS setup on nix-darwin, running agent-harness daily                                                       | Nix               | —                                                                            |
+| [furedea.com](https://github.com/furedea/furedea.com)       | My personal website and blog                                                                                    | TypeScript, Astro | [Visit](https://furedea.com)                                                 |
+| [rater](https://github.com/furedea/rater)                   | Terminal annotation tool: label, measure agreement, adjudicate, and serve over SSH                              | Go                | [Release](https://github.com/furedea/rater/releases/latest)                  |
+| [LLM-chatbot](https://github.com/Okapi-dog/LLM-chatbot)     | LINE chatbot recommending products with an LLM (team)                                                           | Python            | [Commits](https://github.com/Okapi-dog/LLM-chatbot/commits?author=furedea)   |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="">
